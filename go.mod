@@ -3,7 +3,7 @@ module github.com/miekg/dns
 go 1.27.4
 
 require (
-	github.com/mr-torgue/go-openssl v1.1.0
+	github.com/mr-torgue/go-openssl v1.1.1
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/net v0.52.0
 	golang.org/x/sync v0.20.0
